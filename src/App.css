@@ -1,0 +1,278 @@
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ 
+/* Add to your global CSS */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* Add to your global CSS */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #705832, #705832);
+  border-radius: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #705832, #705832);
+}
+
+/* Glass morphism effect */
+.glass-effect {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse animation */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.transform-3d {
+  transform: translateZ(0);
+  transition: transform 0.3s ease;
+}
+
+.translate-z-10 {
+  transform: translateZ(10px);
+}
+
+.translate-z-20 {
+  transform: translateZ(20px);
+}
+
+.hover-3d:hover {
+  transform: translateZ(20px) rotateX(5deg) rotateY(5deg);
+}
+
+.shadow-3d {
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Custom scrollbar for 3D effect */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #705832, #705832);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #705832, #705832);
+}
+
+.libertinus-mono-regular {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", "Liberation Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.image2{
+  /* width: 100%; */
+  height: 100vh;
+  background-color: rgba(245,229,215,255);
+  display: flex;
+  align-items: left;
+  /* margin-top:; */
+  /* justify-content: center; */
+  width: 100vw;
+}
+.image1{
+  /* width: 100%; */
+  height: 100vh;
+  display: flex;
+  align-items: left;
+  /* margin-top:; */
+  /* justify-content: center; */
+  width: 100vw;
+}
+
+.icons-header {
+  font-size: 1.2rem;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.icons-header:hover {
+  color: #787878;
+}
+.icons-header2 {
+  font-size: 1.2rem;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.icons-header2:hover {
+  color: #705832;
+}
+
+.slick-slide {
+  /* overflow: hidden; */
+  padding: 0 10px; /* Adjust the padding value as needed */
+}
+/*  */
+
+.slider-container {
+  width: 85%;   /* set custom width (80%, 1000px, etc.) */
+  margin: 0 auto; 
+}
+
+
+
+/* .slick-prev, 
+.slick-next {
+  width: 40px;       
+  height: 40px;      
+  z-index: 10;
+  border-radius: 20px; 
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.slick-prev {
+  left: -60px;       
+}
+
+.slick-next {
+  right: -60px;      
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 20px;
+  color: white;
+  line-height: 40px;
+} */
+
+.slick-dots li.slick-active div {
+  background-color: black !important; /* active dot filled */
+  opacity: 1 !important;
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+
+}
+
+.animate-marquee {
+  display: inline-block;
+
+  padding-left: 100%;
+  animation: marquee 90s linear infinite;
+  
+}
+
+
+.circle-container{
+  position: relative;
+  width: 200px;
+  margin: 0 auto;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.circle-text {
+  color: aliceblue;
+  margin-left: 50px;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  animation: rotate 10s linear infinite;
+}
+.circle-text span {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  text-align: center;
+  font-size: 16px;
+  /* font-weight: bold; */
+  /* text-transform: uppercase; */
+  letter-spacing: 6px;
+  /* transform: rotate(0deg); */
+  /* animation: text-rotate 10s linear infinite reverse; */
+}
+/* Rotate container */
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Keep text upright while rotating */
+@keyframes text-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}

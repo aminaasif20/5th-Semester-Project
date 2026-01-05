@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1735822672000,
+    "shopName": "Floyd Furniture",
+    "email": "floyd@example.com",
+    "password": "password123",
+    "products": [
+      {
+        "id": 1735822675000,
+        "sellerId": 1735822672000,
+        "sellerName": "Floyd Furniture",
+        "name": "Seller Special Chair",
+        "price": 450,
+        "image": "/images/africa-chair-3.jpg",
+        "hoverImage": "/images/africa-chair-4.jpg",
+        "rating": 5,
+        "discription": "A special chair added by the seller.",
+        "category": "Furniture",
+        "brand": "Floyd",
+        "color": "Brown",
+        "createdAt": "1/2/2026, 6:15:00 PM"
+      }
+    ],
+    "createdAt": "1/2/2026, 5:57:52 PM"
+  },
+  {
+    "id": 1735822673000,
+    "shopName": "Reform Decor",
+    "email": "reform@example.com",
+    "password": "password123",
+    "products": [],
+    "createdAt": "1/2/2026, 5:57:52 PM"
+  }
+]
